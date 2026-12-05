@@ -1,52 +1,9 @@
-"""Read the public blog's rendered HTML on stdin and refresh its three README links."""
+"""Refresh the README from the public blog index, newest publication first."""
 
+import json
 import re
 import sys
-from html.parser import HTMLParser
 from pathlib import Path
-
-
-class BlogCards(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.posts = []
-        self.href = self.field = None
-        self.title = self.tag = ""
-        self.awaiting_tag = False
-        self.is_card = False
-
-    def handle_starttag(self, name, attrs):
-        attrs = dict(attrs)
-        classes = (attrs.get("class") or "").split()
-        if name == "a":
-            self.href = attrs.get("href")
-            self.title = self.tag = ""
-            self.field = None
-            self.awaiting_tag = self.is_card = False
-        elif self.href:
-            if name == "h3" and "blog-title" in classes:
-                self.is_card = True
-                self.field = "title"
-            elif "blog-tags" in classes:
-                self.awaiting_tag = True
-            elif name == "span" and self.awaiting_tag:
-                self.field = "tag"
-                self.awaiting_tag = False
-
-    def handle_data(self, data):
-        if self.field == "title":
-            self.title += data
-        elif self.field == "tag":
-            self.tag += data
-
-    def handle_endtag(self, name):
-        if (name, self.field) in {("h3", "title"), ("span", "tag")}:
-            self.field = None
-        if name == "a":
-            if self.is_card:
-                self.posts.append((self.href, self.title.strip(), self.tag.strip()))
-            self.href = self.field = None
-            self.is_card = False
 
 
 def label(value):
@@ -54,19 +11,23 @@ def label(value):
     return re.sub(r"[\\\[\]<>*&_`~|]", lambda m: f"&#{ord(m[0])};", value)
 
 
-def refresh(readme, html):
-    cards = BlogCards()
-    cards.feed(html)
-    cards.close()
-    posts = cards.posts[:3]
-    if len({href for href, _, _ in posts}) != 3:
-        raise ValueError("Expected three distinct blog cards")
+def refresh(readme, index):
+    posts = index["posts"]
+    if len(posts) != index["total"] or len(posts) < 3:
+        raise ValueError("Expected the complete published blog index")
+    if any(type(post["createdAt"]) is not int or post["createdAt"] <= 0 for post in posts):
+        raise ValueError("Blog index contains an invalid publication date")
+    latest = sorted(posts, key=lambda post: (-post["createdAt"], post["slug"]))[:3]
+    if len({post["slug"] for post in latest}) != 3:
+        raise ValueError("Expected three distinct posts")
     lines = []
-    for href, title, tag in posts:
-        if not title or not re.fullmatch(r"/blog/[\w-]+/?", href, re.ASCII):
-            raise ValueError("Blog card has a missing title or an unexpected link")
+    for post in latest:
+        slug, title = post["slug"], post["title"].strip()
+        if not title or not re.fullmatch(r"[\w-]+", slug, re.ASCII):
+            raise ValueError("Blog post has a missing title or an unexpected slug")
+        tag = next(iter(post["tags"]), "")
         prefix = f"**{label(tag[:1].upper() + tag[1:])}** · " if tag else ""
-        lines.append(f"- {prefix}[{label(title)}](https://uzairtariq.com{href})")
+        lines.append(f"- {prefix}[{label(title)}](https://uzairtariq.com/blog/{slug})")
 
     start, end = "<!-- blog:start -->", "<!-- blog:end -->"
     if readme.count(start) != 1 or readme.count(end) != 1 or readme.index(start) > readme.index(end):
@@ -79,6 +40,6 @@ def refresh(readme, html):
 if __name__ == "__main__":
     path = Path("README.md")
     original = path.read_text(encoding="utf-8")
-    updated = refresh(original, sys.stdin.buffer.read().decode("utf-8"))
+    updated = refresh(original, json.load(sys.stdin.buffer))
     if updated != original:
         path.write_text(updated, encoding="utf-8", newline="\n")

@@ -18,11 +18,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - name: Read the first three posts from the blog
+      - name: Select the three most recently published posts
         shell: bash
         run: |
-          curl --fail --silent --show-error --location --retry 3 --max-time 30 https://uzairtariq.com/blog --output "$RUNNER_TEMP/blog.html"
-          python3 .github/scripts/update-blog.py < "$RUNNER_TEMP/blog.html"
+          python3 .github/scripts/test_update_blog.py
+          curl --fail --silent --show-error --location --retry 3 --max-time 30 https://uzairtariq.com/api/blog/search --output "$RUNNER_TEMP/blog.json"
+          python3 .github/scripts/update-blog.py < "$RUNNER_TEMP/blog.json"
       - name: Commit changed posts
         shell: bash
         run: |
