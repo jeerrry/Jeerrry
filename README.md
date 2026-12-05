@@ -1,4 +1,7 @@
-![Uzair Tariq, Staff Software Engineer at Overjet. A programmer and cat at a softly lit desk.](./assets/night-shift.jpg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-shift.jpg">
+  <img src="./assets/night-shift.svg" alt="Uzair Tariq, Staff Software Engineer at Overjet. A programmer and cat at a softly lit desk.">
+</picture>
 
 I build data pipelines. Before Overjet, I worked on live games at Revolving Games, from player rewards to the services behind seasonal events.
 
@@ -12,9 +15,13 @@ I’m also reading *Designing Data-Intensive Applications*. My [bookshelf](https
 
 ## From my blog
 
-- **Distributed systems** · [Why distributed systems can’t trust the clock](https://uzairtariq.com/blog/why-distributed-systems-cannot-trust-the-clock)
-- **Python** · [Tasks, timeouts, and cancellation in asyncio](https://uzairtariq.com/blog/python-asyncio-a-practical-mental-model-for-safe-concurrent-work)
-- **Performance** · [How Discord cut WebSocket traffic by 40%](https://uzairtariq.com/blog/how-discord-cut-websocket-traffic-by-40)
+<!-- blog:start -->
+
+- **Linearizability** · [Linearizability: The Promise Behind Fresh Reads](https://uzairtariq.com/blog/linearizability-the-promise-behind-fresh-reads)
+- **Distributed systems** · [How Distributed Systems Decide What Is True](https://uzairtariq.com/blog/how-distributed-systems-decide-what-is-true)
+- **Distributed systems** · [Why Distributed Systems Cannot Trust the Clock](https://uzairtariq.com/blog/why-distributed-systems-cannot-trust-the-clock)
+
+<!-- blog:end -->
 
 [Full archive](https://uzairtariq.com/blog)
 
