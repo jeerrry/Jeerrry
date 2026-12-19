@@ -17,9 +17,9 @@ I’m also reading *Designing Data-Intensive Applications*. My [bookshelf](https
 
 <!-- blog:start -->
 
+- **Distributed systems** · [Ordering Guarantees in Distributed Systems](https://uzairtariq.com/blog/ordering-guarantees-in-distributed-systems)
 - **Linearizability** · [Linearizability: The Promise Behind Fresh Reads](https://uzairtariq.com/blog/linearizability-the-promise-behind-fresh-reads)
 - **Distributed systems** · [How Distributed Systems Decide What Is True](https://uzairtariq.com/blog/how-distributed-systems-decide-what-is-true)
-- **Distributed systems** · [Why Distributed Systems Cannot Trust the Clock](https://uzairtariq.com/blog/why-distributed-systems-cannot-trust-the-clock)
 
 <!-- blog:end -->
 
