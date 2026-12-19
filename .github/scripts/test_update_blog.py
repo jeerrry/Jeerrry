@@ -52,7 +52,7 @@ class BlogTest(TestCase):
             [f"entry-{i}" for i in (5, 6, 4, 3, 2, 1)],
         )
 
-    def test_each_card_has_matching_links_text_and_three_valid_images(self):
+    def test_each_card_has_matching_links_text_and_responsive_images(self):
         self.posts[-1].update(
             title='Paths <a> & "quotes" [x] *y*',
             excerpt="A <script> & </details>",
@@ -63,7 +63,7 @@ class BlogTest(TestCase):
         self.assertIsNone(doc.find(".//script"))
         cards = doc.findall('p[@align="center"]/a')
         fallback = doc.findall("details/p")
-        self.assertEqual((len(cards), len(fallback), len(files)), (6, 6, 19))
+        self.assertEqual((len(cards), len(fallback), len(files)), (6, 6, 37))
         self.assertEqual(len(doc.findall('p[@align="center"]/br')), 2)
         self.assertTrue(doc.findtext("details/summary"))
         used = set()
@@ -78,11 +78,17 @@ class BlogTest(TestCase):
             self.assertEqual(img.get("alt"), p["title"] + " — Dec 18, 2026 · " + p["tags"][0])
             sources = pic.findall("source")
             self.assertEqual(
-                [s.get("media") for s in sources], ["(max-width: 1123px)", "(max-width: 1263px)"]
+                [s.get("media") for s in sources],
+                [
+                    "(prefers-reduced-motion: no-preference) and (max-width: 1123px)",
+                    "(prefers-reduced-motion: no-preference) and (max-width: 1263px)",
+                    "(prefers-reduced-motion: no-preference)",
+                    "(max-width: 1123px)",
+                    "(max-width: 1263px)",
+                ],
             )
-            for path, w in zip(
-                [s.get("srcset") for s in sources] + [img.get("src")], (282, 338, 410)
-            ):
+            paths = [s.get("srcset") for s in sources] + [img.get("src")]
+            for path, w in zip(paths, (282, 338, 410) * 2):
                 self.assertTrue(path.startswith("./assets/blog/"))
                 used.add(path[2:])
                 svg = ET.fromstring(files[path[2:]])
@@ -90,6 +96,11 @@ class BlogTest(TestCase):
                 self.assertEqual(svg.findtext("{*}title"), p["title"])
                 self.assertIn(p["excerpt"], svg.findtext("{*}desc"))
                 self.assertIsNone(svg.find(".//{*}script"))
+            for moving, still in zip(paths[:3], paths[3:]):
+                animated_svg, static_svg = files[moving[2:]], files[still[2:]]
+                self.assertIn("@keyframes", animated_svg)
+                self.assertNotIn("<style>", static_svg)
+                self.assertEqual(animated_svg.replace(script["MOTION"], ""), static_svg)
         self.assertEqual(used, set(files) - {"README.md"})
 
     def test_long_unicode_and_unbroken_titles_keep_full_accessible_text(self):
@@ -148,7 +159,7 @@ class BlogTest(TestCase):
             self.assertEqual(cards[0].read_bytes(), original[cards[0]])
             self.posts[-1]["excerpt"] = "Updated excerpt"
             update(root, index(self.posts))
-            self.assertEqual(sum(c.read_bytes() != original[c] for c in cards), 3)
+            self.assertEqual(sum(c.read_bytes() != original[c] for c in cards), 6)
             self.assertIn("Updated excerpt", path.read_text(encoding="utf-8"))
             update(root, index(self.posts + [post(7)]))
             self.assertNotIn("entry-1", path.read_text(encoding="utf-8"))

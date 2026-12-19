@@ -4,7 +4,8 @@
     <linearGradient id="shade"><stop offset="51%" stop-color="#101324"/><stop offset="69%" stop-color="#101324" stop-opacity=".88"/><stop offset="87%" stop-color="#101324" stop-opacity="0"/></linearGradient></defs>
     <g clip-path="url(#edge)">
     <rect width="282" height="116" fill="#101324"/>
-    <g transform="translate(81,0) scale(0.54)"><defs>
+    <g transform="translate(81,0) scale(0.54)">
+<defs>
 <linearGradient id="sky" x2="0" y2="1"><stop offset="0.00" stop-color="#090f2d"/><stop offset="0.25" stop-color="#123766"/><stop offset="0.50" stop-color="#206984"/><stop offset="0.75" stop-color="#62c9c2"/><stop offset="1.00" stop-color="#ddf5db"/></linearGradient>
 <linearGradient id="lake" x2="0" y2="1"><stop offset="0.00" stop-color="#16405c"/><stop offset="0.50" stop-color="#0d243e"/><stop offset="1.00" stop-color="#070f21"/></linearGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop offset="0.00" stop-color="#f2ffe7"/><stop offset="1.00" stop-color="#ffbd52"/></linearGradient>
@@ -125,16 +126,26 @@
 <circle cx="343.0" cy="16.7" r="0.7" fill="#f2ffe7" opacity="0.82"/>
 <circle cx="277.4" cy="63.8" r="1.0" fill="#f2ffe7" opacity="0.3"/>
 <circle cx="224.5" cy="100.9" r="0.8" fill="#f2ffe7" opacity="0.8"/>
+<g class="star" style="animation-delay:-2.00s">
 <path fill="none" d="M107 52h6m-3 -4v8" opacity="0.8" stroke="#f2ffe7" stroke-width="0.8" />
 <circle cx="110.0" cy="52.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-2.00s">
 <path fill="none" d="M224 24h6m-3 -4v8" opacity="0.8" stroke="#f2ffe7" stroke-width="0.8" />
 <circle cx="227.0" cy="24.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-4.00s">
 <path fill="none" d="M347 62h6m-3 -4v8" opacity="0.8" stroke="#f2ffe7" stroke-width="0.8" />
 <circle cx="350.0" cy="62.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-3.00s">
 <path fill="none" d="M149 88h6m-3 -4v8" opacity="0.8" stroke="#f2ffe7" stroke-width="0.8" />
 <circle cx="152.0" cy="88.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-3.33s">
 <path fill="none" d="M371 52h6m-3 -4v8" opacity="0.8" stroke="#f2ffe7" stroke-width="0.8" />
 <circle cx="374.0" cy="52.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
 <circle cx="226.0" cy="58.0" r="68" fill="url(#halo)" opacity="1"/>
 <path fill="#f2ffe7" d="M233 34a24 24 0 1 0 16 34A22 22 0 0 1 233 34Z" opacity="1" />
 <path fill="#070f21" d="M190 81q4 -1 6 2q2 -5 8 -5q-6 2 -8 7Z" opacity="1" />
@@ -361,6 +372,7 @@
 <path fill="none" d="M129.8 184.1h10.7" opacity="0.22" stroke="#6bfce0" stroke-width="0.8" />
 <path fill="none" d="M419.9 192.2h14.7" opacity="0.36" stroke="#6bfce0" stroke-width="0.8" />
 <path fill="none" d="M406.6 213.3h19.7" opacity="0.22" stroke="#6bfce0" stroke-width="0.8" />
+<g class="water">
 <path fill="none" d="M222.7 214.9h12.0" opacity="0.5" stroke="#f2ffe7" stroke-width="1" />
 <path fill="none" d="M225.3 196.9h11.7" opacity="0.36" stroke="#f2ffe7" stroke-width="1" />
 <path fill="none" d="M200.8 202.0h9.3" opacity="0.21" stroke="#f2ffe7" stroke-width="1" />
@@ -437,8 +449,10 @@
 <path fill="none" d="M323.3 215.0h12.2" opacity="0.31" stroke="#f2ffe7" stroke-width="1" />
 <path fill="none" d="M321.8 200.8h3.5" opacity="0.3" stroke="#f2ffe7" stroke-width="1" />
 <path fill="none" d="M318.4 198.9h12.7" opacity="0.25" stroke="#f2ffe7" stroke-width="1" />
-<path fill="#f2ffe7" d="M312 78L128 88 118 120Z" opacity="0.26" />
-<path fill="#f2ffe7" d="M312 78L426 86 426 104Z" opacity="0.2" />
+</g><g class="beam">
+<path fill="#f2ffe7" d="M312 78L128 88 118 120Z" opacity="0.33" />
+<path fill="#f2ffe7" d="M312 78L446 86 446 104Z" opacity="0.24" />
+</g>
 <path fill="#070f21" d="M297 145L304 90H320L327 145Z" opacity="1" />
 <path fill="#070f21" d="M299 91H324L320 86H304ZM301 72L312 63L323 72Z" opacity="1" />
 <path fill="#f2ffe7" d="M305 73H319V85H305Z" opacity="1" />

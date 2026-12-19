@@ -3,6 +3,27 @@
 from math import cos, pi, sin
 from random import Random
 
+MOTION = """<style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes glint { 0%,100% {opacity:.35} 50% {opacity:1} }
+      @keyframes transmit { to {stroke-dashoffset:-70} }
+      @keyframes sweep { 0%,100% {transform:rotate(-8deg);opacity:.6} 50% {transform:rotate(9deg);opacity:1} }
+      @keyframes ripple { from {transform:translateX(-4px);opacity:.54} to {transform:translateX(5px);opacity:.94} }
+      @keyframes signal { from {stroke-dashoffset:24;opacity:.96} to {stroke-dashoffset:-360;opacity:.96} }
+      @keyframes turn { to {transform:rotate(360deg)} }
+      @keyframes cross { 0% {transform:translateX(165px);opacity:0} 20%,84% {opacity:1} 100% {transform:translateX(440px);opacity:0} }
+      @keyframes lights { 0%,23%,100% {opacity:1} 45%,73% {opacity:.08} }
+      .star {animation:glint 4s ease-in-out infinite}
+      .radio {animation:transmit 4s linear infinite}
+      .beam {transform-origin:312px 78px;animation:sweep 8s ease-in-out infinite}
+      .water {animation:ripple 2s ease-in-out infinite alternate}
+      .signal {animation:signal 4s linear infinite}
+      .hand {transform-origin:249px 111px;animation:turn 24s linear infinite}
+      .car {animation:cross 8s linear infinite}
+      .lit {animation:lights 8s ease-in-out infinite}
+    }
+    </style>"""
+
 
 def scene(n):
     # A fixed seed keeps the landscape identical across sizes and refreshes.
@@ -148,8 +169,10 @@ def scene(n):
         x, y = rand(0, 430), rand(1, 109)
         dot(x, y, round(rand(0.3, 1.05), 1), hot, round(rand(0.25, 0.95), 2))
     for x, y in [(110, 52), (227, 24), (350, 62), (152, 88), (374, 52)]:
+        emit(f'<g class="star" style="animation-delay:-{x % 13 / 3:.2f}s">')
         line(f"M{x - 3} {y}h6m-3 -4v8", hot, 0.8, 0.8)
         flare(x, y, 6, False)
+        emit("</g>")
     if n == 0:
         flare(287, 99, 126, False)
         dot(287, 99, 40, "url(#sun)")
@@ -204,10 +227,25 @@ def scene(n):
                 line(f"M{i * 8} -61v9", dark, 3)
                 for j in [11, 16]:
                     line(f"M{i * j} -78q{i * 5} 8 0 16", hot, 1.25, 0.8)
-            flare(0, -70, 12)
+            emit('<g class="star">')
+            flare(0, -70, 17)
+            emit("</g>")
             emit("</g>")
 
-        line("M102 115Q151 32 201 62Q295 18 365 106", hot, 1, 0.85, 'stroke-dasharray="3 4"')
+        line(
+            "M102 115Q151 32 201 62Q295 18 365 106",
+            hot,
+            1,
+            0.85,
+            'class="radio" stroke-dasharray="3 4"',
+        )
+        line(
+            "M201 62Q295 18 365 106",
+            hot,
+            3,
+            0,
+            'class="signal" stroke-linecap="round" stroke-dasharray="16 176" pathLength="192"',
+        )
         tower(102, 154, 39)
         tower(365, 147, 41)
         tower(201, 141, 79)
@@ -252,6 +290,7 @@ def scene(n):
         for i in range(190):
             x, y = rand(40, 434), rand(156, 221)
             line(f"M{x:.1f} {y:.1f}h{rand(1, 21):.1f}", glow, 0.8, round(rand(0.05, 0.36), 2))
+        emit('<g class="water">')
         for x in (225, 310):
             for i in range(38):
                 y = rand(156, 215)
@@ -262,8 +301,10 @@ def scene(n):
                     1,
                     round(rand(0.2, 0.85), 2),
                 )
-        path("M312 78L128 88 118 120Z", hot, 0.26)
-        path("M312 78L426 86 426 104Z", hot, 0.2)
+        emit('</g><g class="beam">')
+        path("M312 78L128 88 118 120Z", hot, 0.33)
+        path("M312 78L446 86 446 104Z", hot, 0.24)
+        emit("</g>")
         path("M297 145L304 90H320L327 145Z", dark)
         path("M299 91H324L320 86H304ZM301 72L312 63L323 72Z", dark)
         path("M305 73H319V85H305Z", hot)
@@ -341,8 +382,17 @@ def scene(n):
             1.15,
             0.86,
         )
+        line(
+            "M221 48L322 33 360 105 258 144Z",
+            hot,
+            2.8,
+            0,
+            'class="signal" stroke-linecap="round" stroke-dasharray="20 364" pathLength="384"',
+        )
         for x, y in [(147, 118), (221, 48), (258, 144), (360, 105), (322, 33)]:
+            emit(f'<g class="star" style="animation-delay:-{(x + y) % 7 / 2}s">')
             flare(x, y, 24)
+            emit("</g>")
             dot(x, y, 3.3, hot)
             line(f"M{x - 8} {y}h16m-8 -8v16", hot, 1, 0.9)
         ridge(
@@ -393,7 +443,9 @@ def scene(n):
         for j in range(12):
             a = pi * j / 6
             dot(249 + 15 * cos(a), 111 + 15 * sin(a), 1, front)
-        line("M241 105L249 111 256 99", dark, 2.4)
+        line("M241 105L249 111", dark, 2.4)
+        line("M249 111L256 99", dark, 2.4, 1, 'class="hand"')
+        dot(249, 111, 1.8, dark)
         for j in [234, 246, 258]:
             path(f"M{j} 145h5v18h-5z", hot, 0.8)
         for x in range(130, 454, 37):
@@ -412,8 +464,10 @@ def scene(n):
         ridge([(0, 95), (148, 127), (211, 106), (271, 141), (360, 112), (440, 139)], distant, 1)
         ridge([(0, 121), (212, 149), (322, 176), (448, 112)], mid, 0.8, 7)
         path("M0 162H440V232H0Z", "url(#lake)")
+        emit('<g class="water">')
         for j in range(132):
             line(f"M{rand(140, 425):.1f} {rand(164, 221):.1f}h{rand(3, 18):.1f}", glow, 1, 0.42)
+        emit("</g>")
         for x in [210, 352]:
             path(f"M{x - 4} 174V70h8V174Z", dark)
             line(f"M{x - 7} 76h14M{x - 7} 85h14", dark, 3)
@@ -426,6 +480,12 @@ def scene(n):
                 line(f"M{x - 8 + 142 * k:.1f} {76 + 186 * k * (1 - k):.1f}V136", dark, 1.25)
         line("M0 136H450", dark, 7)
         line("M0 131H450", hot, 1.8, 1, 'stroke-dasharray="2 5"')
+        for delay in (0, -4.5):
+            emit(f'<g class="car" opacity="0" style="animation-delay:{delay}s">')
+            dot(0, 128, 13, "url(#halo)")
+            line("M-7 128H1", hot, 2.5, 1, 'stroke-linecap="round"')
+            dot(-10, 128, 1.5, "#ff8c6a")
+            emit("</g>")
         ridge([(0, 138), (199, 159), (282, 222), (385, 179), (446, 130)], dark, 0.68, 8)
         for x in (178, 188, 403, 418):
             pine(x, 172, rand(53, 98), dark)
@@ -444,11 +504,20 @@ def scene(n):
                 if layer == 2 and 295 < x < 328:
                     y = 75
                     line(f"M{x + w // 2} 36V81", c, 2)
-                    flare(x + w // 2, 36, 8)
+                    emit('<g class="star">')
+                    flare(x + w // 2, 36, 13)
+                    emit("</g>")
                 path(f"M{x} 226V{y}h{w}V226Z M{x + 4} {y}v-8h{w - 10}v8Z", c)
                 for q in range(y + 5, 217, 8):
                     for k in range(x + 4, x + w - 3, 6):
                         if rand(0, 1) > 0.63:
+                            window = (k * 37 + q * 17 + layer) % 23
+                            if window < 9:
+                                emit(
+                                    f'<g class="lit" style="animation-delay:-{window * 0.87:.2f}s">'
+                                )
                             path(f"M{k} {q}h3v4h-3Z", hot, round(rand(0.43, 1), 2))
+                            if window < 9:
+                                emit("</g>")
                 x += w + 1
     return "\n".join(out)

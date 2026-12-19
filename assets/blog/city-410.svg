@@ -4,7 +4,8 @@
     <linearGradient id="shade"><stop offset="53%" stop-color="#101324"/><stop offset="67%" stop-color="#101324" stop-opacity=".88"/><stop offset="87%" stop-color="#101324" stop-opacity="0"/></linearGradient></defs>
     <g clip-path="url(#edge)">
     <rect width="410" height="112" fill="#101324"/>
-    <g transform="translate(191,0) scale(0.54)"><defs>
+    <g transform="translate(191,0) scale(0.54)">
+<defs>
 <linearGradient id="sky" x2="0" y2="1"><stop offset="0.00" stop-color="#171a38"/><stop offset="0.25" stop-color="#443a68"/><stop offset="0.50" stop-color="#985a61"/><stop offset="0.75" stop-color="#ec9d47"/><stop offset="1.00" stop-color="#ffe2a4"/></linearGradient>
 <linearGradient id="lake" x2="0" y2="1"><stop offset="0.00" stop-color="#62334c"/><stop offset="0.50" stop-color="#362343"/><stop offset="1.00" stop-color="#161227"/></linearGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop offset="0.00" stop-color="#ffefb9"/><stop offset="1.00" stop-color="#ffbd52"/></linearGradient>
@@ -125,16 +126,26 @@
 <circle cx="153.0" cy="84.0" r="0.4" fill="#ffefb9" opacity="0.58"/>
 <circle cx="18.3" cy="30.7" r="0.6" fill="#ffefb9" opacity="0.82"/>
 <circle cx="55.0" cy="5.6" r="1.0" fill="#ffefb9" opacity="0.83"/>
+<g class="star" style="animation-delay:-2.00s">
 <path fill="none" d="M107 52h6m-3 -4v8" opacity="0.8" stroke="#ffefb9" stroke-width="0.8" />
 <circle cx="110.0" cy="52.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-2.00s">
 <path fill="none" d="M224 24h6m-3 -4v8" opacity="0.8" stroke="#ffefb9" stroke-width="0.8" />
 <circle cx="227.0" cy="24.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-4.00s">
 <path fill="none" d="M347 62h6m-3 -4v8" opacity="0.8" stroke="#ffefb9" stroke-width="0.8" />
 <circle cx="350.0" cy="62.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-3.00s">
 <path fill="none" d="M149 88h6m-3 -4v8" opacity="0.8" stroke="#ffefb9" stroke-width="0.8" />
 <circle cx="152.0" cy="88.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
+<g class="star" style="animation-delay:-3.33s">
 <path fill="none" d="M371 52h6m-3 -4v8" opacity="0.8" stroke="#ffefb9" stroke-width="0.8" />
 <circle cx="374.0" cy="52.0" r="6" fill="url(#halo)" opacity="1"/>
+</g>
 <path fill="#ffefb9" d="M411.0 90.4l17.0 -2.1l6.6 1Z" opacity="0.21" />
 <path fill="#ffefb9" d="M420.3 130.0l55.6 -3.0l21.6 1Z" opacity="0.11" />
 <path fill="#ffefb9" d="M393.7 89.6l46.8 -3.7l18.2 1Z" opacity="0.24" />
@@ -177,64 +188,108 @@
 <path fill="#ffefb9" d="M96 152h3v4h-3Z" opacity="0.67" />
 <path fill="#ffefb9" d="M102 152h3v4h-3Z" opacity="0.63" />
 <path fill="#ffefb9" d="M96 160h3v4h-3Z" opacity="0.52" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M84 168h3v4h-3Z" opacity="0.96" />
+</g>
 <path fill="#ffefb9" d="M96 168h3v4h-3Z" opacity="0.84" />
 <path fill="#ffefb9" d="M90 176h3v4h-3Z" opacity="0.94" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M102 176h3v4h-3Z" opacity="0.45" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M84 184h3v4h-3Z" opacity="0.55" />
+</g>
 <path fill="#ffefb9" d="M90 184h3v4h-3Z" opacity="0.73" />
 <path fill="#ffefb9" d="M90 192h3v4h-3Z" opacity="0.5" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M96 192h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M90 200h3v4h-3Z" opacity="0.94" />
 <path fill="#ffefb9" d="M102 200h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M90 208h3v4h-3Z" opacity="0.81" />
 <path fill="#ffefb9" d="M84 216h3v4h-3Z" opacity="0.55" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M96 216h3v4h-3Z" opacity="0.49" />
+</g>
 <path fill="#945560" d="M112 226V115h31V226Z M116 115v-8h21v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M134 120h3v4h-3Z" opacity="0.74" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M116 128h3v4h-3Z" opacity="0.86" />
+</g>
 <path fill="#ffefb9" d="M128 128h3v4h-3Z" opacity="1.0" />
 <path fill="#ffefb9" d="M122 136h3v4h-3Z" opacity="0.76" />
 <path fill="#ffefb9" d="M128 136h3v4h-3Z" opacity="0.74" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M116 144h3v4h-3Z" opacity="0.84" />
+</g>
 <path fill="#ffefb9" d="M122 144h3v4h-3Z" opacity="0.44" />
 <path fill="#ffefb9" d="M122 152h3v4h-3Z" opacity="0.74" />
 <path fill="#ffefb9" d="M122 160h3v4h-3Z" opacity="0.49" />
 <path fill="#ffefb9" d="M122 168h3v4h-3Z" opacity="0.76" />
 <path fill="#ffefb9" d="M134 168h3v4h-3Z" opacity="0.62" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M122 176h3v4h-3Z" opacity="0.79" />
+</g>
 <path fill="#ffefb9" d="M116 184h3v4h-3Z" opacity="0.59" />
 <path fill="#ffefb9" d="M128 184h3v4h-3Z" opacity="0.75" />
 <path fill="#ffefb9" d="M116 192h3v4h-3Z" opacity="0.86" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M122 200h3v4h-3Z" opacity="0.91" />
+</g>
 <path fill="#ffefb9" d="M134 200h3v4h-3Z" opacity="0.91" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M122 208h3v4h-3Z" opacity="0.71" />
+</g>
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M116 216h3v4h-3Z" opacity="0.65" />
+</g>
 <path fill="#ffefb9" d="M122 216h3v4h-3Z" opacity="0.98" />
 <path fill="#ffefb9" d="M128 216h3v4h-3Z" opacity="0.44" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M134 216h3v4h-3Z" opacity="0.65" />
+</g>
 <path fill="#945560" d="M144 226V142h18V226Z M148 142v-8h8v8Z" opacity="1" />
 <path fill="#ffefb9" d="M148 147h3v4h-3Z" opacity="0.81" />
 <path fill="#ffefb9" d="M154 147h3v4h-3Z" opacity="0.67" />
 <path fill="#ffefb9" d="M148 155h3v4h-3Z" opacity="0.76" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M154 155h3v4h-3Z" opacity="0.53" />
+</g>
 <path fill="#ffefb9" d="M148 163h3v4h-3Z" opacity="0.81" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M154 179h3v4h-3Z" opacity="0.95" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M148 195h3v4h-3Z" opacity="0.89" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M148 203h3v4h-3Z" opacity="0.96" />
+</g>
 <path fill="#945560" d="M163 226V140h26V226Z M167 140v-8h16v8Z" opacity="1" />
 <path fill="#ffefb9" d="M167 145h3v4h-3Z" opacity="0.67" />
 <path fill="#ffefb9" d="M167 169h3v4h-3Z" opacity="0.88" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M173 169h3v4h-3Z" opacity="0.79" />
+</g>
 <path fill="#ffefb9" d="M167 177h3v4h-3Z" opacity="0.64" />
 <path fill="#ffefb9" d="M179 177h3v4h-3Z" opacity="0.79" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M173 185h3v4h-3Z" opacity="0.81" />
+</g>
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M185 185h3v4h-3Z" opacity="0.54" />
+</g>
 <path fill="#ffefb9" d="M179 193h3v4h-3Z" opacity="0.51" />
 <path fill="#ffefb9" d="M173 201h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M179 201h3v4h-3Z" opacity="0.64" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M185 201h3v4h-3Z" opacity="0.71" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M167 209h3v4h-3Z" opacity="0.45" />
+</g>
 <path fill="#ffefb9" d="M173 209h3v4h-3Z" opacity="0.73" />
 <path fill="#945560" d="M190 226V122h27V226Z M194 122v-8h17v8Z" opacity="1" />
 <path fill="#ffefb9" d="M194 127h3v4h-3Z" opacity="0.55" />
@@ -243,18 +298,32 @@
 <path fill="#ffefb9" d="M212 135h3v4h-3Z" opacity="0.53" />
 <path fill="#ffefb9" d="M194 143h3v4h-3Z" opacity="0.95" />
 <path fill="#ffefb9" d="M212 143h3v4h-3Z" opacity="0.59" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M200 151h3v4h-3Z" opacity="0.7" />
+</g>
 <path fill="#ffefb9" d="M212 151h3v4h-3Z" opacity="0.73" />
 <path fill="#ffefb9" d="M194 159h3v4h-3Z" opacity="0.62" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M200 167h3v4h-3Z" opacity="0.62" />
+</g>
 <path fill="#ffefb9" d="M206 167h3v4h-3Z" opacity="0.6" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M200 175h3v4h-3Z" opacity="0.47" />
+</g>
 <path fill="#ffefb9" d="M206 175h3v4h-3Z" opacity="0.86" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M194 183h3v4h-3Z" opacity="0.63" />
+</g>
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M200 183h3v4h-3Z" opacity="0.79" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M212 183h3v4h-3Z" opacity="0.84" />
+</g>
 <path fill="#ffefb9" d="M200 191h3v4h-3Z" opacity="0.84" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M194 215h3v4h-3Z" opacity="0.86" />
+</g>
 <path fill="#ffefb9" d="M212 215h3v4h-3Z" opacity="0.98" />
 <path fill="#945560" d="M218 226V115h29V226Z M222 115v-8h19v8Z" opacity="1" />
 <path fill="#ffefb9" d="M222 128h3v4h-3Z" opacity="0.49" />
@@ -263,46 +332,84 @@
 <path fill="#ffefb9" d="M222 144h3v4h-3Z" opacity="0.63" />
 <path fill="#ffefb9" d="M234 144h3v4h-3Z" opacity="0.94" />
 <path fill="#ffefb9" d="M240 144h3v4h-3Z" opacity="0.74" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M228 160h3v4h-3Z" opacity="0.73" />
+</g>
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M240 160h3v4h-3Z" opacity="0.64" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M222 176h3v4h-3Z" opacity="0.88" />
+</g>
 <path fill="#ffefb9" d="M228 176h3v4h-3Z" opacity="0.74" />
 <path fill="#ffefb9" d="M228 184h3v4h-3Z" opacity="0.47" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M240 184h3v4h-3Z" opacity="0.59" />
+</g>
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M234 200h3v4h-3Z" opacity="0.96" />
+</g>
 <path fill="#ffefb9" d="M240 200h3v4h-3Z" opacity="0.92" />
 <path fill="#ffefb9" d="M228 208h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M222 216h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M240 216h3v4h-3Z" opacity="0.86" />
 <path fill="#945560" d="M248 226V121h35V226Z M252 121v-8h25v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M276 126h3v4h-3Z" opacity="0.54" />
+</g>
 <path fill="#ffefb9" d="M264 134h3v4h-3Z" opacity="0.6" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M276 134h3v4h-3Z" opacity="0.56" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M270 142h3v4h-3Z" opacity="0.71" />
+</g>
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M252 150h3v4h-3Z" opacity="0.71" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M270 150h3v4h-3Z" opacity="0.63" />
+</g>
 <path fill="#ffefb9" d="M264 158h3v4h-3Z" opacity="0.82" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M252 166h3v4h-3Z" opacity="0.6" />
+</g>
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M270 166h3v4h-3Z" opacity="0.7" />
+</g>
 <path fill="#ffefb9" d="M270 174h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M276 174h3v4h-3Z" opacity="0.49" />
 <path fill="#ffefb9" d="M270 182h3v4h-3Z" opacity="0.84" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M264 190h3v4h-3Z" opacity="0.54" />
+</g>
 <path fill="#ffefb9" d="M258 198h3v4h-3Z" opacity="0.83" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M264 198h3v4h-3Z" opacity="0.75" />
+</g>
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M276 198h3v4h-3Z" opacity="0.52" />
+</g>
 <path fill="#ffefb9" d="M252 206h3v4h-3Z" opacity="0.44" />
 <path fill="#ffefb9" d="M264 206h3v4h-3Z" opacity="0.69" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M276 206h3v4h-3Z" opacity="0.61" />
+</g>
 <path fill="#ffefb9" d="M252 214h3v4h-3Z" opacity="0.62" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M258 214h3v4h-3Z" opacity="0.84" />
+</g>
 <path fill="#ffefb9" d="M264 214h3v4h-3Z" opacity="0.79" />
 <path fill="#945560" d="M284 226V117h32V226Z M288 117v-8h22v8Z" opacity="1" />
 <path fill="#ffefb9" d="M288 122h3v4h-3Z" opacity="0.59" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M294 122h3v4h-3Z" opacity="0.85" />
+</g>
 <path fill="#ffefb9" d="M300 122h3v4h-3Z" opacity="0.8" />
 <path fill="#ffefb9" d="M288 130h3v4h-3Z" opacity="0.55" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M288 138h3v4h-3Z" opacity="0.48" />
+</g>
 <path fill="#ffefb9" d="M300 138h3v4h-3Z" opacity="0.45" />
 <path fill="#ffefb9" d="M300 146h3v4h-3Z" opacity="0.84" />
 <path fill="#ffefb9" d="M294 162h3v4h-3Z" opacity="0.88" />
@@ -312,44 +419,72 @@
 <path fill="#ffefb9" d="M288 178h3v4h-3Z" opacity="0.67" />
 <path fill="#ffefb9" d="M294 178h3v4h-3Z" opacity="0.94" />
 <path fill="#ffefb9" d="M288 186h3v4h-3Z" opacity="0.44" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M300 186h3v4h-3Z" opacity="0.65" />
+</g>
 <path fill="#ffefb9" d="M288 194h3v4h-3Z" opacity="0.79" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M300 194h3v4h-3Z" opacity="0.89" />
+</g>
 <path fill="#ffefb9" d="M288 202h3v4h-3Z" opacity="0.91" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M294 202h3v4h-3Z" opacity="0.93" />
+</g>
 <path fill="#ffefb9" d="M300 202h3v4h-3Z" opacity="0.89" />
 <path fill="#ffefb9" d="M288 210h3v4h-3Z" opacity="0.76" />
 <path fill="#ffefb9" d="M300 210h3v4h-3Z" opacity="0.52" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M312 210h3v4h-3Z" opacity="0.5" />
+</g>
 <path fill="#945560" d="M317 226V104h21V226Z M321 104v-8h11v8Z" opacity="1" />
 <path fill="#ffefb9" d="M321 109h3v4h-3Z" opacity="0.86" />
 <path fill="#ffefb9" d="M327 109h3v4h-3Z" opacity="0.91" />
 <path fill="#ffefb9" d="M327 125h3v4h-3Z" opacity="0.78" />
 <path fill="#ffefb9" d="M321 133h3v4h-3Z" opacity="0.85" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M327 141h3v4h-3Z" opacity="0.45" />
+</g>
 <path fill="#ffefb9" d="M321 149h3v4h-3Z" opacity="0.47" />
 <path fill="#ffefb9" d="M333 149h3v4h-3Z" opacity="0.73" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M321 165h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M333 173h3v4h-3Z" opacity="0.56" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M321 181h3v4h-3Z" opacity="0.69" />
+</g>
 <path fill="#ffefb9" d="M333 181h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M327 189h3v4h-3Z" opacity="0.79" />
 <path fill="#ffefb9" d="M333 189h3v4h-3Z" opacity="0.82" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M333 205h3v4h-3Z" opacity="0.96" />
+</g>
 <path fill="#ffefb9" d="M327 213h3v4h-3Z" opacity="0.65" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M333 213h3v4h-3Z" opacity="0.45" />
+</g>
 <path fill="#945560" d="M339 226V152h33V226Z M343 152v-8h23v8Z" opacity="1" />
 <path fill="#ffefb9" d="M349 157h3v4h-3Z" opacity="0.52" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M355 157h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M361 157h3v4h-3Z" opacity="0.83" />
 <path fill="#ffefb9" d="M343 173h3v4h-3Z" opacity="0.89" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M349 173h3v4h-3Z" opacity="0.89" />
+</g>
 <path fill="#ffefb9" d="M361 173h3v4h-3Z" opacity="0.6" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M367 173h3v4h-3Z" opacity="0.57" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M349 181h3v4h-3Z" opacity="0.78" />
+</g>
 <path fill="#ffefb9" d="M361 189h3v4h-3Z" opacity="0.75" />
 <path fill="#ffefb9" d="M343 197h3v4h-3Z" opacity="0.8" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M367 197h3v4h-3Z" opacity="0.54" />
+</g>
 <path fill="#ffefb9" d="M349 205h3v4h-3Z" opacity="0.6" />
 <path fill="#ffefb9" d="M355 205h3v4h-3Z" opacity="0.57" />
 <path fill="#ffefb9" d="M367 205h3v4h-3Z" opacity="0.97" />
@@ -357,26 +492,46 @@
 <path fill="#ffefb9" d="M367 213h3v4h-3Z" opacity="0.91" />
 <path fill="#945560" d="M373 226V136h24V226Z M377 136v-8h14v8Z" opacity="1" />
 <path fill="#ffefb9" d="M377 141h3v4h-3Z" opacity="0.72" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M389 141h3v4h-3Z" opacity="0.51" />
+</g>
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M383 149h3v4h-3Z" opacity="0.81" />
+</g>
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M383 157h3v4h-3Z" opacity="0.52" />
+</g>
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M377 189h3v4h-3Z" opacity="0.51" />
+</g>
 <path fill="#ffefb9" d="M383 189h3v4h-3Z" opacity="0.67" />
 <path fill="#ffefb9" d="M383 197h3v4h-3Z" opacity="0.72" />
 <path fill="#ffefb9" d="M389 197h3v4h-3Z" opacity="0.45" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M377 205h3v4h-3Z" opacity="0.61" />
+</g>
 <path fill="#ffefb9" d="M383 205h3v4h-3Z" opacity="0.52" />
 <path fill="#ffefb9" d="M377 213h3v4h-3Z" opacity="0.55" />
 <path fill="#ffefb9" d="M383 213h3v4h-3Z" opacity="0.77" />
 <path fill="#945560" d="M398 226V142h22V226Z M402 142v-8h12v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M402 147h3v4h-3Z" opacity="0.68" />
+</g>
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M408 147h3v4h-3Z" opacity="0.58" />
+</g>
 <path fill="#ffefb9" d="M414 147h3v4h-3Z" opacity="0.55" />
 <path fill="#ffefb9" d="M414 155h3v4h-3Z" opacity="0.74" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M402 163h3v4h-3Z" opacity="0.48" />
+</g>
 <path fill="#ffefb9" d="M408 163h3v4h-3Z" opacity="0.69" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M402 171h3v4h-3Z" opacity="0.85" />
+</g>
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M402 179h3v4h-3Z" opacity="0.79" />
+</g>
 <path fill="#ffefb9" d="M402 187h3v4h-3Z" opacity="0.78" />
 <path fill="#ffefb9" d="M408 187h3v4h-3Z" opacity="0.5" />
 <path fill="#ffefb9" d="M402 195h3v4h-3Z" opacity="0.84" />
@@ -387,81 +542,137 @@
 <path fill="#945560" d="M421 226V113h17V226Z M425 113v-8h7v8Z" opacity="1" />
 <path fill="#ffefb9" d="M431 118h3v4h-3Z" opacity="0.8" />
 <path fill="#ffefb9" d="M425 126h3v4h-3Z" opacity="0.7" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M431 150h3v4h-3Z" opacity="0.73" />
+</g>
 <path fill="#ffefb9" d="M425 158h3v4h-3Z" opacity="0.79" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M425 182h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M431 182h3v4h-3Z" opacity="0.95" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M425 190h3v4h-3Z" opacity="0.76" />
+</g>
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M425 198h3v4h-3Z" opacity="0.5" />
+</g>
 <path fill="#62334c" d="M80 226V171h23V226Z M84 171v-8h13v8Z" opacity="1" />
 <path fill="#ffefb9" d="M90 184h3v4h-3Z" opacity="0.68" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M84 200h3v4h-3Z" opacity="0.7" />
+</g>
 <path fill="#ffefb9" d="M84 216h3v4h-3Z" opacity="0.5" />
 <path fill="#ffefb9" d="M90 216h3v4h-3Z" opacity="0.74" />
 <path fill="#62334c" d="M104 226V137h20V226Z M108 137v-8h10v8Z" opacity="1" />
 <path fill="#ffefb9" d="M108 150h3v4h-3Z" opacity="0.96" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M114 158h3v4h-3Z" opacity="0.81" />
+</g>
 <path fill="#ffefb9" d="M108 166h3v4h-3Z" opacity="0.92" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M114 166h3v4h-3Z" opacity="0.49" />
+</g>
 <path fill="#ffefb9" d="M120 166h3v4h-3Z" opacity="0.55" />
 <path fill="#ffefb9" d="M120 174h3v4h-3Z" opacity="0.79" />
 <path fill="#ffefb9" d="M120 182h3v4h-3Z" opacity="0.74" />
 <path fill="#ffefb9" d="M114 198h3v4h-3Z" opacity="0.67" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M108 206h3v4h-3Z" opacity="0.61" />
+</g>
 <path fill="#ffefb9" d="M114 206h3v4h-3Z" opacity="0.82" />
 <path fill="#ffefb9" d="M114 214h3v4h-3Z" opacity="0.7" />
 <path fill="#62334c" d="M125 226V165h23V226Z M129 165v-8h13v8Z" opacity="1" />
 <path fill="#ffefb9" d="M135 170h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M135 178h3v4h-3Z" opacity="0.84" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M141 186h3v4h-3Z" opacity="0.49" />
+</g>
 <path fill="#ffefb9" d="M129 194h3v4h-3Z" opacity="0.69" />
 <path fill="#ffefb9" d="M129 202h3v4h-3Z" opacity="0.95" />
 <path fill="#ffefb9" d="M135 202h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M129 210h3v4h-3Z" opacity="0.6" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M141 210h3v4h-3Z" opacity="0.9" />
+</g>
 <path fill="#62334c" d="M149 226V162h35V226Z M153 162v-8h25v8Z" opacity="1" />
 <path fill="#ffefb9" d="M153 167h3v4h-3Z" opacity="0.72" />
 <path fill="#ffefb9" d="M165 167h3v4h-3Z" opacity="0.66" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M177 167h3v4h-3Z" opacity="0.89" />
+</g>
 <path fill="#ffefb9" d="M153 183h3v4h-3Z" opacity="0.88" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M177 183h3v4h-3Z" opacity="0.59" />
+</g>
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M159 191h3v4h-3Z" opacity="0.66" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M171 191h3v4h-3Z" opacity="0.81" />
+</g>
 <path fill="#ffefb9" d="M177 199h3v4h-3Z" opacity="0.44" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M153 207h3v4h-3Z" opacity="0.8" />
+</g>
 <path fill="#ffefb9" d="M159 207h3v4h-3Z" opacity="0.86" />
 <path fill="#ffefb9" d="M165 207h3v4h-3Z" opacity="0.66" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M171 207h3v4h-3Z" opacity="0.52" />
+</g>
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M153 215h3v4h-3Z" opacity="0.96" />
+</g>
 <path fill="#ffefb9" d="M177 215h3v4h-3Z" opacity="0.65" />
 <path fill="#62334c" d="M185 226V173h35V226Z M189 173v-8h25v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M195 178h3v4h-3Z" opacity="0.57" />
+</g>
 <path fill="#ffefb9" d="M201 178h3v4h-3Z" opacity="0.58" />
 <path fill="#ffefb9" d="M207 178h3v4h-3Z" opacity="0.9" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M213 178h3v4h-3Z" opacity="0.94" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M195 186h3v4h-3Z" opacity="0.52" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M195 194h3v4h-3Z" opacity="0.72" />
+</g>
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M195 202h3v4h-3Z" opacity="0.82" />
+</g>
 <path fill="#ffefb9" d="M195 210h3v4h-3Z" opacity="0.59" />
 <path fill="#ffefb9" d="M201 210h3v4h-3Z" opacity="0.6" />
 <path fill="#62334c" d="M221 226V128h30V226Z M225 128v-8h20v8Z" opacity="1" />
 <path fill="#ffefb9" d="M231 133h3v4h-3Z" opacity="0.84" />
 <path fill="#ffefb9" d="M237 133h3v4h-3Z" opacity="0.57" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M243 133h3v4h-3Z" opacity="0.61" />
+</g>
 <path fill="#ffefb9" d="M237 141h3v4h-3Z" opacity="0.87" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M225 149h3v4h-3Z" opacity="0.9" />
+</g>
 <path fill="#ffefb9" d="M237 149h3v4h-3Z" opacity="0.79" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M243 149h3v4h-3Z" opacity="0.62" />
+</g>
 <path fill="#ffefb9" d="M231 157h3v4h-3Z" opacity="0.67" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M243 157h3v4h-3Z" opacity="0.93" />
+</g>
 <path fill="#ffefb9" d="M231 165h3v4h-3Z" opacity="0.95" />
 <path fill="#ffefb9" d="M225 173h3v4h-3Z" opacity="0.5" />
 <path fill="#ffefb9" d="M231 181h3v4h-3Z" opacity="0.96" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M231 189h3v4h-3Z" opacity="0.51" />
+</g>
 <path fill="#ffefb9" d="M243 189h3v4h-3Z" opacity="0.95" />
 <path fill="#ffefb9" d="M225 197h3v4h-3Z" opacity="0.65" />
 <path fill="#ffefb9" d="M237 197h3v4h-3Z" opacity="0.53" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M231 205h3v4h-3Z" opacity="0.48" />
+</g>
 <path fill="#ffefb9" d="M243 205h3v4h-3Z" opacity="0.63" />
 <path fill="#ffefb9" d="M225 213h3v4h-3Z" opacity="0.98" />
 <path fill="#62334c" d="M252 226V174h19V226Z M256 174v-8h9v8Z" opacity="1" />
@@ -473,63 +684,109 @@
 <path fill="#ffefb9" d="M294 163h3v4h-3Z" opacity="0.6" />
 <path fill="#ffefb9" d="M276 171h3v4h-3Z" opacity="0.95" />
 <path fill="#ffefb9" d="M294 171h3v4h-3Z" opacity="0.48" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M276 179h3v4h-3Z" opacity="0.67" />
+</g>
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M282 179h3v4h-3Z" opacity="0.68" />
+</g>
 <path fill="#ffefb9" d="M288 179h3v4h-3Z" opacity="0.46" />
 <path fill="#ffefb9" d="M282 187h3v4h-3Z" opacity="0.96" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M294 187h3v4h-3Z" opacity="0.6" />
+</g>
 <path fill="#ffefb9" d="M282 203h3v4h-3Z" opacity="0.82" />
 <path fill="#ffefb9" d="M288 203h3v4h-3Z" opacity="0.94" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M276 211h3v4h-3Z" opacity="0.53" />
+</g>
 <path fill="#ffefb9" d="M282 211h3v4h-3Z" opacity="0.72" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M288 211h3v4h-3Z" opacity="0.73" />
+</g>
 <path fill="#62334c" d="M302 226V156h34V226Z M306 156v-8h24v8Z" opacity="1" />
 <path fill="#ffefb9" d="M312 169h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M330 169h3v4h-3Z" opacity="0.62" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M306 177h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M312 177h3v4h-3Z" opacity="0.89" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M324 177h3v4h-3Z" opacity="0.79" />
+</g>
 <path fill="#ffefb9" d="M330 177h3v4h-3Z" opacity="0.62" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M318 185h3v4h-3Z" opacity="0.62" />
+</g>
 <path fill="#ffefb9" d="M330 185h3v4h-3Z" opacity="0.91" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M318 193h3v4h-3Z" opacity="0.82" />
+</g>
 <path fill="#ffefb9" d="M324 193h3v4h-3Z" opacity="0.46" />
 <path fill="#ffefb9" d="M306 201h3v4h-3Z" opacity="0.68" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M318 201h3v4h-3Z" opacity="0.82" />
+</g>
 <path fill="#ffefb9" d="M324 201h3v4h-3Z" opacity="0.54" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M318 209h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#62334c" d="M337 226V167h30V226Z M341 167v-8h20v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M353 172h3v4h-3Z" opacity="0.68" />
+</g>
 <path fill="#ffefb9" d="M359 172h3v4h-3Z" opacity="0.74" />
 <path fill="#ffefb9" d="M359 180h3v4h-3Z" opacity="0.54" />
 <path fill="#ffefb9" d="M359 188h3v4h-3Z" opacity="0.47" />
 <path fill="#ffefb9" d="M341 196h3v4h-3Z" opacity="0.61" />
 <path fill="#ffefb9" d="M359 196h3v4h-3Z" opacity="0.89" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M347 204h3v4h-3Z" opacity="0.73" />
+</g>
 <path fill="#ffefb9" d="M353 204h3v4h-3Z" opacity="0.89" />
 <path fill="#ffefb9" d="M353 212h3v4h-3Z" opacity="0.89" />
 <path fill="#62334c" d="M368 226V131h30V226Z M372 131v-8h20v8Z" opacity="1" />
 <path fill="#ffefb9" d="M378 136h3v4h-3Z" opacity="0.87" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M384 144h3v4h-3Z" opacity="0.51" />
+</g>
 <path fill="#ffefb9" d="M372 160h3v4h-3Z" opacity="0.54" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M384 160h3v4h-3Z" opacity="0.48" />
+</g>
 <path fill="#ffefb9" d="M390 160h3v4h-3Z" opacity="0.54" />
 <path fill="#ffefb9" d="M390 168h3v4h-3Z" opacity="0.76" />
 <path fill="#ffefb9" d="M372 176h3v4h-3Z" opacity="0.65" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M378 176h3v4h-3Z" opacity="0.94" />
+</g>
 <path fill="#ffefb9" d="M384 176h3v4h-3Z" opacity="0.71" />
 <path fill="#ffefb9" d="M372 184h3v4h-3Z" opacity="0.73" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M378 184h3v4h-3Z" opacity="0.97" />
+</g>
 <path fill="#ffefb9" d="M384 192h3v4h-3Z" opacity="0.59" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M390 192h3v4h-3Z" opacity="0.44" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M372 200h3v4h-3Z" opacity="1.0" />
+</g>
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M390 200h3v4h-3Z" opacity="0.64" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M372 208h3v4h-3Z" opacity="0.43" />
+</g>
 <path fill="#ffefb9" d="M384 208h3v4h-3Z" opacity="0.46" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M372 216h3v4h-3Z" opacity="0.6" />
+</g>
 <path fill="#ffefb9" d="M384 216h3v4h-3Z" opacity="0.73" />
 <path fill="#62334c" d="M399 226V142h23V226Z M403 142v-8h13v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M403 147h3v4h-3Z" opacity="0.91" />
+</g>
 <path fill="#ffefb9" d="M409 147h3v4h-3Z" opacity="0.44" />
 <path fill="#ffefb9" d="M409 155h3v4h-3Z" opacity="0.59" />
 <path fill="#ffefb9" d="M403 163h3v4h-3Z" opacity="0.61" />
@@ -538,7 +795,9 @@
 <path fill="#ffefb9" d="M403 187h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M415 187h3v4h-3Z" opacity="0.79" />
 <path fill="#ffefb9" d="M415 195h3v4h-3Z" opacity="0.52" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M409 203h3v4h-3Z" opacity="0.74" />
+</g>
 <path fill="#ffefb9" d="M415 203h3v4h-3Z" opacity="0.73" />
 <path fill="#62334c" d="M423 226V137h31V226Z M427 137v-8h21v8Z" opacity="1" />
 <path fill="#ffefb9" d="M427 142h3v4h-3Z" opacity="0.89" />
@@ -546,37 +805,61 @@
 <path fill="#ffefb9" d="M433 158h3v4h-3Z" opacity="0.98" />
 <path fill="#ffefb9" d="M445 158h3v4h-3Z" opacity="0.57" />
 <path fill="#ffefb9" d="M427 166h3v4h-3Z" opacity="0.96" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M433 166h3v4h-3Z" opacity="0.99" />
+</g>
 <path fill="#ffefb9" d="M427 174h3v4h-3Z" opacity="0.53" />
 <path fill="#ffefb9" d="M445 174h3v4h-3Z" opacity="0.53" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M433 190h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M439 190h3v4h-3Z" opacity="0.72" />
 <path fill="#ffefb9" d="M433 198h3v4h-3Z" opacity="0.71" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M445 214h3v4h-3Z" opacity="0.84" />
+</g>
 <path fill="#362343" d="M80 226V176h25V226Z M84 176v-8h15v8Z" opacity="1" />
 <path fill="#ffefb9" d="M90 181h3v4h-3Z" opacity="0.89" />
 <path fill="#ffefb9" d="M84 189h3v4h-3Z" opacity="0.55" />
 <path fill="#ffefb9" d="M90 189h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M84 197h3v4h-3Z" opacity="0.55" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M96 197h3v4h-3Z" opacity="0.96" />
+</g>
 <path fill="#ffefb9" d="M90 205h3v4h-3Z" opacity="0.98" />
 <path fill="#ffefb9" d="M96 213h3v4h-3Z" opacity="0.79" />
 <path fill="#362343" d="M106 226V163h26V226Z M110 163v-8h16v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M110 168h3v4h-3Z" opacity="0.97" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M110 176h3v4h-3Z" opacity="0.88" />
+</g>
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M128 176h3v4h-3Z" opacity="0.47" />
+</g>
 <path fill="#ffefb9" d="M116 184h3v4h-3Z" opacity="0.94" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M128 184h3v4h-3Z" opacity="0.67" />
+</g>
 <path fill="#ffefb9" d="M116 192h3v4h-3Z" opacity="0.75" />
 <path fill="#ffefb9" d="M110 208h3v4h-3Z" opacity="0.91" />
 <path fill="#ffefb9" d="M128 208h3v4h-3Z" opacity="0.64" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M116 216h3v4h-3Z" opacity="0.75" />
+</g>
 <path fill="#362343" d="M133 226V148h31V226Z M137 148v-8h21v8Z" opacity="1" />
 <path fill="#ffefb9" d="M137 153h3v4h-3Z" opacity="0.96" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M143 161h3v4h-3Z" opacity="0.75" />
+</g>
 <path fill="#ffefb9" d="M149 169h3v4h-3Z" opacity="0.54" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M137 185h3v4h-3Z" opacity="0.67" />
+</g>
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M155 185h3v4h-3Z" opacity="0.69" />
+</g>
 <path fill="#ffefb9" d="M143 193h3v4h-3Z" opacity="0.93" />
 <path fill="#ffefb9" d="M155 209h3v4h-3Z" opacity="0.53" />
 <path fill="#362343" d="M165 226V176h23V226Z M169 176v-8h13v8Z" opacity="1" />
@@ -591,83 +874,143 @@
 <path fill="#ffefb9" d="M193 192h3v4h-3Z" opacity="0.74" />
 <path fill="#ffefb9" d="M193 200h3v4h-3Z" opacity="0.93" />
 <path fill="#ffefb9" d="M205 208h3v4h-3Z" opacity="0.65" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M193 216h3v4h-3Z" opacity="0.75" />
+</g>
 <path fill="#362343" d="M212 226V144h33V226Z M216 144v-8h23v8Z" opacity="1" />
 <path fill="#ffefb9" d="M216 149h3v4h-3Z" opacity="0.82" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M222 149h3v4h-3Z" opacity="0.44" />
+</g>
 <path fill="#ffefb9" d="M234 149h3v4h-3Z" opacity="0.53" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M240 149h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M216 157h3v4h-3Z" opacity="0.9" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M222 157h3v4h-3Z" opacity="0.67" />
+</g>
 <path fill="#ffefb9" d="M216 165h3v4h-3Z" opacity="0.77" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M240 173h3v4h-3Z" opacity="0.66" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M234 181h3v4h-3Z" opacity="0.75" />
+</g>
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M216 189h3v4h-3Z" opacity="0.86" />
+</g>
 <path fill="#ffefb9" d="M240 189h3v4h-3Z" opacity="0.58" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M216 205h3v4h-3Z" opacity="0.95" />
+</g>
 <path fill="#ffefb9" d="M222 205h3v4h-3Z" opacity="0.86" />
 <path fill="#ffefb9" d="M228 205h3v4h-3Z" opacity="0.9" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M216 213h3v4h-3Z" opacity="0.69" />
+</g>
 <path fill="#ffefb9" d="M222 213h3v4h-3Z" opacity="0.71" />
 <path fill="#ffefb9" d="M234 213h3v4h-3Z" opacity="0.73" />
 <path fill="#362343" d="M246 226V143h17V226Z M250 143v-8h7v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M256 156h3v4h-3Z" opacity="0.51" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M256 164h3v4h-3Z" opacity="0.52" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M250 180h3v4h-3Z" opacity="0.58" />
+</g>
 <path fill="#ffefb9" d="M256 196h3v4h-3Z" opacity="0.93" />
 <path fill="#362343" d="M264 226V157h33V226Z M268 157v-8h23v8Z" opacity="1" />
 <path fill="#ffefb9" d="M286 162h3v4h-3Z" opacity="0.69" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M280 170h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M286 170h3v4h-3Z" opacity="0.94" />
 <path fill="#ffefb9" d="M274 178h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M268 194h3v4h-3Z" opacity="0.65" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M274 194h3v4h-3Z" opacity="0.8" />
+</g>
 <path fill="#ffefb9" d="M280 194h3v4h-3Z" opacity="0.64" />
 <path fill="#ffefb9" d="M286 194h3v4h-3Z" opacity="0.99" />
 <path fill="#ffefb9" d="M268 202h3v4h-3Z" opacity="0.85" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M274 202h3v4h-3Z" opacity="0.69" />
+</g>
 <path fill="#ffefb9" d="M286 202h3v4h-3Z" opacity="0.71" />
 <path fill="#ffefb9" d="M268 210h3v4h-3Z" opacity="0.94" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M274 210h3v4h-3Z" opacity="0.75" />
+</g>
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M292 210h3v4h-3Z" opacity="0.61" />
+</g>
 <path fill="none" d="M307 36V81" opacity="1" stroke="#362343" stroke-width="2" />
-<circle cx="307.0" cy="36.0" r="8" fill="url(#halo)" opacity="1"/>
+<g class="star">
+<circle cx="307.0" cy="36.0" r="13" fill="url(#halo)" opacity="1"/>
 <circle cx="307.0" cy="36.0" r="1.75" fill="#ffefb9" opacity="1"/>
+</g>
 <path fill="#362343" d="M298 226V75h18V226Z M302 75v-8h8v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M302 80h3v4h-3Z" opacity="0.95" />
+</g>
 <path fill="#ffefb9" d="M308 80h3v4h-3Z" opacity="0.71" />
 <path fill="#ffefb9" d="M302 96h3v4h-3Z" opacity="0.88" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M308 112h3v4h-3Z" opacity="0.46" />
+</g>
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M308 120h3v4h-3Z" opacity="0.74" />
+</g>
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M308 128h3v4h-3Z" opacity="0.53" />
+</g>
 <path fill="#ffefb9" d="M302 136h3v4h-3Z" opacity="0.98" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M302 152h3v4h-3Z" opacity="0.45" />
+</g>
 <path fill="#ffefb9" d="M308 176h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M308 192h3v4h-3Z" opacity="0.65" />
 <path fill="#ffefb9" d="M302 200h3v4h-3Z" opacity="0.44" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M308 216h3v4h-3Z" opacity="0.86" />
+</g>
 <path fill="none" d="M331 36V81" opacity="1" stroke="#362343" stroke-width="2" />
-<circle cx="331.0" cy="36.0" r="8" fill="url(#halo)" opacity="1"/>
+<g class="star">
+<circle cx="331.0" cy="36.0" r="13" fill="url(#halo)" opacity="1"/>
 <circle cx="331.0" cy="36.0" r="1.75" fill="#ffefb9" opacity="1"/>
+</g>
 <path fill="#362343" d="M317 226V75h28V226Z M321 75v-8h18v8Z" opacity="1" />
 <path fill="#ffefb9" d="M339 80h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M321 88h3v4h-3Z" opacity="0.86" />
 <path fill="#ffefb9" d="M321 96h3v4h-3Z" opacity="0.79" />
 <path fill="#ffefb9" d="M339 96h3v4h-3Z" opacity="0.96" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M339 104h3v4h-3Z" opacity="0.52" />
+</g>
 <path fill="#ffefb9" d="M327 112h3v4h-3Z" opacity="0.81" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M339 112h3v4h-3Z" opacity="0.65" />
+</g>
 <path fill="#ffefb9" d="M327 120h3v4h-3Z" opacity="0.67" />
 <path fill="#ffefb9" d="M333 120h3v4h-3Z" opacity="0.87" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M321 128h3v4h-3Z" opacity="0.44" />
+</g>
 <path fill="#ffefb9" d="M327 128h3v4h-3Z" opacity="0.61" />
 <path fill="#ffefb9" d="M333 128h3v4h-3Z" opacity="0.44" />
 <path fill="#ffefb9" d="M339 136h3v4h-3Z" opacity="0.85" />
 <path fill="#ffefb9" d="M321 152h3v4h-3Z" opacity="1.0" />
 <path fill="#ffefb9" d="M327 152h3v4h-3Z" opacity="0.69" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M333 152h3v4h-3Z" opacity="0.76" />
+</g>
 <path fill="#ffefb9" d="M339 152h3v4h-3Z" opacity="0.86" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M327 168h3v4h-3Z" opacity="0.8" />
+</g>
 <path fill="#ffefb9" d="M333 168h3v4h-3Z" opacity="0.97" />
 <path fill="#ffefb9" d="M333 176h3v4h-3Z" opacity="0.95" />
 <path fill="#ffefb9" d="M321 184h3v4h-3Z" opacity="0.61" />
@@ -675,97 +1018,163 @@
 <path fill="#ffefb9" d="M339 184h3v4h-3Z" opacity="1.0" />
 <path fill="#ffefb9" d="M321 192h3v4h-3Z" opacity="0.73" />
 <path fill="#ffefb9" d="M333 192h3v4h-3Z" opacity="0.61" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M339 192h3v4h-3Z" opacity="0.55" />
+</g>
 <path fill="#362343" d="M346 226V182h23V226Z M350 182v-8h13v8Z" opacity="1" />
 <path fill="#ffefb9" d="M362 187h3v4h-3Z" opacity="0.96" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M350 195h3v4h-3Z" opacity="0.64" />
+</g>
 <path fill="#ffefb9" d="M356 203h3v4h-3Z" opacity="0.44" />
 <path fill="#ffefb9" d="M362 203h3v4h-3Z" opacity="0.93" />
 <path fill="#ffefb9" d="M362 211h3v4h-3Z" opacity="0.44" />
 <path fill="#362343" d="M370 226V180h33V226Z M374 180v-8h23v8Z" opacity="1" />
 <path fill="#ffefb9" d="M374 193h3v4h-3Z" opacity="0.75" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M398 193h3v4h-3Z" opacity="0.93" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M374 201h3v4h-3Z" opacity="0.71" />
+</g>
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M392 209h3v4h-3Z" opacity="0.76" />
+</g>
 <path fill="#362343" d="M404 226V179h23V226Z M408 179v-8h13v8Z" opacity="1" />
 <path fill="#ffefb9" d="M408 184h3v4h-3Z" opacity="0.59" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M414 184h3v4h-3Z" opacity="0.98" />
+</g>
 <path fill="#ffefb9" d="M420 184h3v4h-3Z" opacity="0.55" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M408 192h3v4h-3Z" opacity="0.74" />
+</g>
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M408 208h3v4h-3Z" opacity="0.72" />
+</g>
 <path fill="#362343" d="M428 226V196h25V226Z M432 196v-8h15v8Z" opacity="1" />
 <path fill="#ffefb9" d="M444 201h3v4h-3Z" opacity="0.98" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M438 209h3v4h-3Z" opacity="0.48" />
+</g>
 <path fill="#161227" d="M80 226V194h32V226Z M84 194v-8h22v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M84 199h3v4h-3Z" opacity="0.77" />
+</g>
 <path fill="#ffefb9" d="M96 199h3v4h-3Z" opacity="0.68" />
 <path fill="#ffefb9" d="M108 199h3v4h-3Z" opacity="0.53" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M84 207h3v4h-3Z" opacity="0.9" />
+</g>
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M102 207h3v4h-3Z" opacity="0.62" />
+</g>
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M84 215h3v4h-3Z" opacity="0.68" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M102 215h3v4h-3Z" opacity="0.87" />
+</g>
 <path fill="#ffefb9" d="M108 215h3v4h-3Z" opacity="0.45" />
 <path fill="#161227" d="M113 226V196h20V226Z M117 196v-8h10v8Z" opacity="1" />
 <path fill="#ffefb9" d="M123 201h3v4h-3Z" opacity="0.52" />
+<g class="lit" style="animation-delay:-4.35s">
 <path fill="#ffefb9" d="M129 201h3v4h-3Z" opacity="0.52" />
+</g>
 <path fill="#161227" d="M134 226V192h26V226Z M138 192v-8h16v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M144 205h3v4h-3Z" opacity="0.56" />
+</g>
 <path fill="#ffefb9" d="M156 213h3v4h-3Z" opacity="0.92" />
 <path fill="#161227" d="M161 226V201h18V226Z M165 201v-8h8v8Z" opacity="1" />
 <path fill="#ffefb9" d="M165 206h3v4h-3Z" opacity="0.58" />
 <path fill="#161227" d="M180 226V181h33V226Z M184 181v-8h23v8Z" opacity="1" />
 <path fill="#ffefb9" d="M184 186h3v4h-3Z" opacity="0.73" />
+<g class="lit" style="animation-delay:-5.22s">
 <path fill="#ffefb9" d="M190 186h3v4h-3Z" opacity="0.61" />
+</g>
 <path fill="#ffefb9" d="M196 186h3v4h-3Z" opacity="0.43" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M190 194h3v4h-3Z" opacity="0.93" />
+</g>
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M208 194h3v4h-3Z" opacity="0.62" />
+</g>
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M190 202h3v4h-3Z" opacity="0.49" />
+</g>
 <path fill="#ffefb9" d="M196 202h3v4h-3Z" opacity="0.8" />
 <path fill="#ffefb9" d="M202 202h3v4h-3Z" opacity="0.78" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M208 202h3v4h-3Z" opacity="0.85" />
+</g>
+<g class="lit" style="animation-delay:-6.96s">
 <path fill="#ffefb9" d="M184 210h3v4h-3Z" opacity="0.75" />
+</g>
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M190 210h3v4h-3Z" opacity="0.94" />
+</g>
 <path fill="#ffefb9" d="M196 210h3v4h-3Z" opacity="0.51" />
 <path fill="#161227" d="M214 226V174h17V226Z M218 174v-8h7v8Z" opacity="1" />
 <path fill="#ffefb9" d="M224 179h3v4h-3Z" opacity="0.96" />
 <path fill="#ffefb9" d="M224 195h3v4h-3Z" opacity="0.73" />
 <path fill="#ffefb9" d="M224 203h3v4h-3Z" opacity="0.77" />
 <path fill="#161227" d="M232 226V176h35V226Z M236 176v-8h25v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-3.48s">
 <path fill="#ffefb9" d="M260 181h3v4h-3Z" opacity="0.55" />
+</g>
 <path fill="#ffefb9" d="M236 189h3v4h-3Z" opacity="0.94" />
 <path fill="#ffefb9" d="M248 189h3v4h-3Z" opacity="0.9" />
 <path fill="#ffefb9" d="M254 189h3v4h-3Z" opacity="0.61" />
+<g class="lit" style="animation-delay:-1.74s">
 <path fill="#ffefb9" d="M260 189h3v4h-3Z" opacity="0.75" />
+</g>
 <path fill="#ffefb9" d="M236 197h3v4h-3Z" opacity="0.54" />
 <path fill="#ffefb9" d="M248 197h3v4h-3Z" opacity="0.68" />
+<g class="lit" style="animation-delay:-0.00s">
 <path fill="#ffefb9" d="M260 197h3v4h-3Z" opacity="0.99" />
+</g>
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M236 205h3v4h-3Z" opacity="0.94" />
+</g>
 <path fill="#ffefb9" d="M242 213h3v4h-3Z" opacity="0.83" />
 <path fill="#ffefb9" d="M260 213h3v4h-3Z" opacity="0.9" />
 <path fill="#161227" d="M268 226V196h32V226Z M272 196v-8h22v8Z" opacity="1" />
 <path fill="#ffefb9" d="M284 201h3v4h-3Z" opacity="0.95" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M290 209h3v4h-3Z" opacity="0.72" />
+</g>
 <path fill="#161227" d="M301 226V191h17V226Z M305 191v-8h7v8Z" opacity="1" />
 <path fill="#ffefb9" d="M305 196h3v4h-3Z" opacity="0.94" />
+<g class="lit" style="animation-delay:-6.09s">
 <path fill="#ffefb9" d="M311 196h3v4h-3Z" opacity="0.56" />
+</g>
 <path fill="#ffefb9" d="M305 212h3v4h-3Z" opacity="0.65" />
 <path fill="#161227" d="M319 226V179h24V226Z M323 179v-8h14v8Z" opacity="1" />
 <path fill="#ffefb9" d="M323 184h3v4h-3Z" opacity="0.79" />
+<g class="lit" style="animation-delay:-0.87s">
 <path fill="#ffefb9" d="M335 184h3v4h-3Z" opacity="0.75" />
+</g>
 <path fill="#ffefb9" d="M323 192h3v4h-3Z" opacity="0.77" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M329 208h3v4h-3Z" opacity="0.53" />
+</g>
 <path fill="#ffefb9" d="M323 216h3v4h-3Z" opacity="0.84" />
 <path fill="#161227" d="M344 226V205h17V226Z M348 205v-8h7v8Z" opacity="1" />
 <path fill="#ffefb9" d="M354 210h3v4h-3Z" opacity="0.62" />
 <path fill="#161227" d="M362 226V218h25V226Z M366 218v-8h15v8Z" opacity="1" />
 <path fill="#161227" d="M388 226V220h24V226Z M392 220v-8h14v8Z" opacity="1" />
 <path fill="#161227" d="M413 226V178h22V226Z M417 178v-8h12v8Z" opacity="1" />
+<g class="lit" style="animation-delay:-2.61s">
 <path fill="#ffefb9" d="M417 191h3v4h-3Z" opacity="0.67" />
+</g>
 <path fill="#ffefb9" d="M423 191h3v4h-3Z" opacity="0.56" />
 <path fill="#ffefb9" d="M429 191h3v4h-3Z" opacity="0.59" />
 <path fill="#ffefb9" d="M423 199h3v4h-3Z" opacity="0.86" />
 <path fill="#ffefb9" d="M417 215h3v4h-3Z" opacity="0.88" />
-<path fill="#ffefb9" d="M429 215h3v4h-3Z" opacity="0.89" /></g>
+<g class="lit" style="animation-delay:-3.48s">
+<path fill="#ffefb9" d="M429 215h3v4h-3Z" opacity="0.89" />
+</g></g>
     <rect width="410" height="112" fill="url(#shade)"/>
     <g font-family="Consolas, Liberation Mono, monospace" font-size="13" letter-spacing=".4">
     <text x="19" y="29" font-weight="bold" fill="#ffd48d">SERIALIZABILITY</text>

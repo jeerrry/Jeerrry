@@ -10,7 +10,7 @@ from pathlib import Path
 from unicodedata import combining, east_asian_width
 from xml.etree import ElementTree
 
-from blog_scenes import scene
+from blog_scenes import MOTION, scene
 
 # Each landscape owns three fixed files. Moving a post need not rewrite its images.
 THEMES = (
@@ -199,12 +199,18 @@ def refresh(readme, index):
         url = "https://uzairtariq.com/blog/" + slug
         base = f"assets/blog/{name}"
         artwork = scene(i)
-        for w in SIZES:
-            svg = draw(title, description, tag, date, i, artwork, w)
-            ElementTree.fromstring(svg)
-            files[f"{base}-{w}.svg"] = svg + "\n"
+        # Some browsers ignore reduced motion inside an SVG loaded as an image.
+        # Select motion in the document, with a still fallback at each width.
+        for suffix, style in (("-motion", MOTION), ("", "")):
+            for w in SIZES:
+                svg = draw(title, description, tag, date, i, style + "\n" + artwork, w)
+                ElementTree.fromstring(svg)
+                files[f"{base}-{w}{suffix}.svg"] = svg + "\n"
         links.append(
             f'<a href="{url}"><picture>'
+            f'<source media="(prefers-reduced-motion: no-preference) and (max-width: 1123px)" srcset="./{base}-282-motion.svg">'
+            f'<source media="(prefers-reduced-motion: no-preference) and (max-width: 1263px)" srcset="./{base}-338-motion.svg">'
+            f'<source media="(prefers-reduced-motion: no-preference)" srcset="./{base}-410-motion.svg">'
             f'<source media="(max-width: 1123px)" srcset="./{base}-282.svg">'
             f'<source media="(max-width: 1263px)" srcset="./{base}-338.svg">'
             f'<img src="./{base}-410.svg" alt="{escape(title + " — " + metadata)}"></picture></a>'
